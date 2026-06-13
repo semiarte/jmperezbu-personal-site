@@ -1,0 +1,23 @@
+site:
+  name: "Portfolio"
+  description: "Personal portfolio website"
+  author:
+    name: "José Miguel Pérez"
+    email: "jmperezbu@proton.dev"
+    github: "jmperezbu"
+    linkedin: "jmperezbu"
+
+navigation:
+  - label: "About"
+    path: "/about"
+  - label: "Contact"
+    path: "/contact"
+
+theme:
+  primaryColor: "#2563eb"
+  secondaryColor: "#1e40af"
+  darkMode: true
+
+performance:
+  optimizeImages: true
+  lazyLoad: true

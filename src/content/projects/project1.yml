@@ -1,0 +1,14 @@
+title: "E-Commerce Dashboard"
+description: "A comprehensive e-commerce management dashboard with analytics, inventory management, and customer insights."
+technologies:
+  - React
+  - TypeScript
+  - Next.js
+  - Tailwind CSS
+  - Node.js
+  - MongoDB
+thumbnail: "/placeholder-project1.jpg"
+demoUrl: "https://example.com/demo1"
+repoUrl: "https://github.com/semiarte/project1"
+category: "Web Application"
+slug: "ecommerce-dashboard"

@@ -1,0 +1,25 @@
+export const siteConfig = {
+  name: "Portfolio",
+  description: "Personal portfolio website",
+  author: {
+    name: "José Miguel Pérez",
+    email: "jmperezbu@proton.me",
+    github: "semiarte",
+    linkedin: "semiarte",
+  },
+  navigation: [
+    { label: "Experience", path: "#experience" },
+    { label: "Contact", path: "#contact" },
+  ],
+  theme: {
+    primaryColor: "#2563eb",
+    secondaryColor: "#1e40af",
+    darkMode: true,
+  },
+  performance: {
+    optimizeImages: true,
+    lazyLoad: true,
+  },
+};
+
+export default siteConfig;

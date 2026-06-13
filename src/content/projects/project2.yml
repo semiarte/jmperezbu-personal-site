@@ -1,0 +1,12 @@
+title: "Task Management App"
+description: "A productivity application for managing tasks, projects, and team collaboration with real-time updates."
+technologies:
+  - React
+  - TypeScript
+  - Firebase
+  - Tailwind CSS
+thumbnail: "/placeholder-project2.jpg"
+demoUrl: "https://example.com/demo2"
+repoUrl: "https://github.com/semiarte/project2"
+category: "Productivity"
+slug: "task-management-app"

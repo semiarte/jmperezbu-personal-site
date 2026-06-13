@@ -1,0 +1,12 @@
+title: "Weather Dashboard"
+description: "Real-time weather tracking application with forecasts, historical data, and interactive maps."
+technologies:
+  - React
+  - JavaScript
+  - API Integration
+  - Chart.js
+thumbnail: "/placeholder-project3.jpg"
+demoUrl: "https://example.com/demo3"
+repoUrl: "https://github.com/semiarte/project3"
+category: "Data Visualization"
+slug: "weather-dashboard"
