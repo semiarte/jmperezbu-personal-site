@@ -24,16 +24,16 @@ export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-(--navy) text-slate-200 scroll-smooth">
       <Header navigationLinks={navigationLinks} authorName={siteConfigData.authorName} />
-      <main className="flex-1">
+      <main className="flex-1 max-w-6xl mx-auto">
         {/* Hero Section */}
-          <section id="hero">
-            <Hero
-              authorTitle={siteConfigData.authorTitle}
-              authorIntro={siteConfigData.authorIntro}
-            />
-          </section>
-          <Experience />
-          <Contact />
+        <section id="hero">
+          <Hero
+            authorTitle={siteConfigData.authorTitle}
+            authorIntro={siteConfigData.authorIntro}
+          />
+        </section>
+        <Experience />
+        <Contact />
       </main>
       <Footer />
     </div>

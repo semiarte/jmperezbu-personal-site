@@ -55,21 +55,22 @@ export default function Header({ navigationLinks, authorName }: HeaderProps) {
 
   return (
     <header
-      className={`fixed w-full z-50 transition-all duration-300 ${
-        isScrolled
-          ? "backdrop-blur-sm"
-          : "bg-transparent"
-      }`}
+      className={`fixed w-full z-50 py-6 ${isScrolled
+        ? "2xl:px-0 px-4" : "px-4 md:px-0"}`}
     >
-      <nav className="max-w-7xl mx-auto 2xl:px-0 px-8 py-6">
+      <nav className={`max-w-7xl mx-auto transition-all duration-300 ${isScrolled
+        ? "backdrop-blur-sm bg-slate-50/5 rounded-none md:rounded-full py-4"
+        : "backdrop-blur-sm md:backdrop-blur-none bg-slate-50/5 md:bg-transparent 2xl:px-0 md:px-8 py-4 md:py-0"}`}>
         {/* Desktop Navigation */}
-        <div className="hidden md:flex justify-between items-center">
+        <div className={`hidden md:flex items-center justify-between ${isScrolled
+          ? "px-12"
+          : ""}`}>
           <a
             href="#hero"
             onClick={(e) => handleNavClick(e, "#hero")}
             className="font-medium text-2xl text-slate-200 tracking-wide"
           >
-            { authorName }
+            {authorName}
           </a>
           <div className="flex items-center space-x-12">
             {navigationLinks.map((link) => (
@@ -77,18 +78,17 @@ export default function Header({ navigationLinks, authorName }: HeaderProps) {
                 key={link.path}
                 href={link.path}
                 onClick={(e) => handleNavClick(e, link.path)}
-                className={`text-lg font-medium transition-colors duration-200 ${
-                  activeSection === link.path
-                    ? "text-teal-400"
-                    : "text-slate-300 hover:text-teal-400"
-                }`}
+                className={`text-lg font-medium transition-colors duration-200 ${activeSection === link.path
+                  ? "text-teal-400"
+                  : "text-slate-300 hover:text-teal-400"
+                  }`}
               >
                 {link.label}
               </a>
             ))}
             <a
-              className="text-lg font-medium text-teal-400 border border-teal-400 hover:translate-(--translate) hover:shadow-(--shadow) hover:shadow-teal-400 transition-all duration-200 rounded-md px-4 py-2"
-              href="https://jmperezbu-cv.netlify.app/" 
+              className="text-lg font-medium text-teal-400 border border-teal-400 hover:scale-105 transition-all duration-200 rounded-full px-4 py-2"
+              href="https://jmperezbu-cv.netlify.app/"
               target="_blank"
             >
               Resume
@@ -97,13 +97,13 @@ export default function Header({ navigationLinks, authorName }: HeaderProps) {
         </div>
 
         {/* Mobile Navigation */}
-        <div className="md:hidden flex justify-between items-center">
+        <div className="md:hidden flex justify-between items-center transition-all duration-300 px-8">
           <a
             href="#hero"
             onClick={(e) => handleNavClick(e, "#hero")}
-            className="font-bold text-xl text-gray-900 dark:text-white"
+            className="font-medium text-xl text-slate-200 tracking-wide"
           >
-            { authorName }
+            {authorName}
           </a>
           <button
             onClick={() => setIsOpen(!isOpen)}
@@ -116,22 +116,29 @@ export default function Header({ navigationLinks, authorName }: HeaderProps) {
 
         {/* Mobile Menu */}
         {isOpen && (
-          <div className="md:hidden mt-4 pb-4 border-t border-gray-200 dark:border-gray-700">
-            <nav className="flex flex-col space-y-3 mt-4">
+          <div className="md:hidden mt-4 pb-4 border-t border-t-(--navy)">
+            <nav className="flex flex-col space-y-3 px-8 mt-4">
               {navigationLinks.map((link) => (
                 <a
                   key={link.path}
                   href={link.path}
                   onClick={(e) => handleNavClick(e, link.path)}
-                  className={`text-base font-medium ${
-                    activeSection === link.path
-                      ? "text-blue-600 dark:text-blue-400"
-                      : "text-gray-700 dark:text-gray-200 hover:text-blue-600 dark:hover:text-blue-400"
-                  }`}
+                  className={`text-base font-medium ${activeSection === link.path
+                    ? "text-teal-400"
+                    : "text-slate-300 hover:text-teal-400"
+                    }`}
                 >
                   {link.label}
                 </a>
               ))}
+              <a
+                type="button"
+                className="max-w-44 text-base text-center font-medium text-teal-400 border border-teal-400 hover:scale-105 transition-all duration-200 rounded-full mt-4 px-6 py-2"
+                href="https://jmperezbu-cv.netlify.app/"
+                target="_blank"
+              >
+                Resume
+              </a>
             </nav>
           </div>
         )}
