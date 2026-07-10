@@ -25,7 +25,7 @@ export default function RootLayout({
       className={geistSans.className}
     >
       <body className="min-h-full flex flex-col selection:bg-teal-400 selection:text-teal-950">
-        <CursorGradient />
+        {/* <CursorGradient /> */}
         {children}
       </body>
     </html>

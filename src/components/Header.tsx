@@ -59,8 +59,8 @@ export default function Header({ navigationLinks, authorName }: HeaderProps) {
         ? "2xl:px-0 px-4" : "px-4 md:px-0"}`}
     >
       <nav className={`max-w-7xl mx-auto transition-all duration-300 ${isScrolled
-        ? "backdrop-blur-sm bg-slate-50/5 rounded-none md:rounded-full py-4"
-        : "backdrop-blur-sm md:backdrop-blur-none bg-slate-50/5 md:bg-transparent 2xl:px-0 md:px-8 py-4 md:py-0"}`}>
+        ? "backdrop-blur-sm bg-slate-900/80 rounded-none md:rounded-full py-4"
+        : "backdrop-blur-sm md:backdrop-blur-none bg-slate-900/80 md:bg-transparent 2xl:px-0 md:px-8 py-4 md:py-0"}`}>
         {/* Desktop Navigation */}
         <div className={`hidden md:flex items-center justify-between ${isScrolled
           ? "px-12"
@@ -123,7 +123,7 @@ export default function Header({ navigationLinks, authorName }: HeaderProps) {
                   key={link.path}
                   href={link.path}
                   onClick={(e) => handleNavClick(e, link.path)}
-                  className={`text-base font-medium ${activeSection === link.path
+                  className={`text-base leading-9 font-medium ${activeSection === link.path
                     ? "text-teal-400"
                     : "text-slate-300 hover:text-teal-400"
                     }`}
@@ -133,7 +133,7 @@ export default function Header({ navigationLinks, authorName }: HeaderProps) {
               ))}
               <a
                 type="button"
-                className="max-w-44 text-base text-center font-medium text-teal-400 border border-teal-400 hover:scale-105 transition-all duration-200 rounded-full mt-4 px-6 py-2"
+                className="text-base text-center font-medium text-teal-400 border border-teal-400 hover:scale-105 transition-all duration-200 rounded-full mt-4 px-6 py-3"
                 href="https://jmperezbu-cv.netlify.app/"
                 target="_blank"
               >

@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useEffect } from "react";
+import styles from "./ScrollReveal.module.css";
 
 interface ScrollRevealProps {
   children: React.ReactNode;
@@ -14,20 +15,17 @@ export default function ScrollReveal({ children, delay = 0 }: ScrollRevealProps)
     const el = ref.current;
     if (!el) return;
 
-    // Check for native scroll-driven animation support
     const supportsScrollTimeline = CSS.supports("animation-timeline", "view()");
 
     if (supportsScrollTimeline) {
-      // Use native CSS scroll-driven animations (handled via class)
-      el.classList.add("scroll-reveal-native");
+      el.classList.add(styles.native);
       return;
     }
 
-    // Fallback: IntersectionObserver for browsers without scroll-timeline
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          el.classList.add("scroll-reveal-visible");
+          el.classList.add(styles.visible);
           observer.unobserve(el);
         }
       },
@@ -41,7 +39,7 @@ export default function ScrollReveal({ children, delay = 0 }: ScrollRevealProps)
   return (
     <div
       ref={ref}
-      className="scroll-reveal"
+      className={styles.scrollReveal}
       style={{ transitionDelay: `${delay}ms` }}
     >
       {children}

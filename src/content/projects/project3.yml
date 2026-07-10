@@ -1,12 +1,11 @@
-title: "Weather Dashboard"
-description: "Real-time weather tracking application with forecasts, historical data, and interactive maps."
+title: "Split4Me App"
+description: "Legacy expense-splitting apps have systematically enclosed their core value propositions within high-cost, recurring subscription paywalls. Split4Me app remain fully functional without requiring an upfront registration wall."
 technologies:
-  - React
-  - JavaScript
-  - API Integration
-  - Chart.js
-thumbnail: "/placeholder-project3.jpg"
+  - Mobile App
+  - React Native
+  - Figma
+thumbnail: "/landing-Donar-App.png"
 demoUrl: "https://example.com/demo3"
 repoUrl: "https://github.com/semiarte/project3"
-category: "Data Visualization"
-slug: "weather-dashboard"
+category: ""
+slug: "spliforme-app"

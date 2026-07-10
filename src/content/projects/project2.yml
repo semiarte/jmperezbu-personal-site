@@ -1,12 +1,11 @@
-title: "Task Management App"
-description: "A productivity application for managing tasks, projects, and team collaboration with real-time updates."
+title: "Cargo website"
+description: "Website for a fictional travel company that offers travel packages designed exclusively for couples. Web design convey a sense of security, while at the same time being business-like. Brand color monochromatic design is a requirement."
 technologies:
-  - React
-  - TypeScript
-  - Firebase
-  - Tailwind CSS
-thumbnail: "/placeholder-project2.jpg"
+  - Web
+  - UX/UI
+  - Figma
+thumbnail: "/landing-Donar-App.png"
 demoUrl: "https://example.com/demo2"
-repoUrl: "https://github.com/semiarte/project2"
-category: "Productivity"
-slug: "task-management-app"
+repoUrl: ""
+category: ""
+slug: "travel-website"

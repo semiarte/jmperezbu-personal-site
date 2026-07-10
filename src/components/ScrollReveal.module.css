@@ -1,0 +1,33 @@
+.scrollReveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes scrollRevealIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@supports (animation-timeline: view()) {
+    .native {
+        opacity: 0;
+        transform: translateY(40px);
+        animation: scrollRevealIn linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 100%;
+        transition: none;
+    }
+}
