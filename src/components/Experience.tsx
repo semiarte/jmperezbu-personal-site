@@ -58,7 +58,10 @@ async function Experience() {
                   <div className="flex-1">
                     <div className="flex flex-wrap items-start justify-between gap-3 mb-3.5">
                       <p className="font-medium text-lg text-slate-300">{exp.position}</p>
-                      <span className="px-4 py-2 rounded-full bg-teal-900/20 text-teal-400 text-xs font-medium whitespace-nowrap">
+                      <span
+                        className="px-4 py-2 rounded-full bg-teal-900/20 text-teal-400 text-xs font-medium whitespace-nowrap"
+                        aria-label={`Employment period: ${exp.period}`}
+                      >
                         {exp.period}
                       </span>
                     </div>
